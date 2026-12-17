@@ -87,10 +87,3 @@ Prasyarat: Node.js (22.13+, 24.3+, atau 26+) dan aplikasi Expo Go di HP.
 Nama jalan dan koordinat disamarkan.
 
 <img src="screenshots/kamera.jpg" alt="Tampilan kamera" width="300">
-
-## Pengembangan Lanjutan (Saran)
-
-- Menyimpan foto dengan resolusi penuh kamera.
-- Pilihan posisi dan warna stempel.
-- Menambahkan nama petugas atau keterangan proyek.
-- Riwayat foto di dalam aplikasi.
